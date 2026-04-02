@@ -139,6 +139,9 @@ export default function Home() {
               <a href="#contact" className="text-slate-300 hover:text-white transition-colors text-sm font-medium">CONTACT</a>
             </div>
             <div className="flex items-center gap-4">
+              <a href="mailto:jeremywuwuwu@gmail.com" className="text-slate-400 hover:text-white transition-colors">
+                <Mail size={20} />
+              </a>
               <a href="https://www.linkedin.com/in/jeremywuwuwu/" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white transition-colors">
                 <Linkedin size={20} />
               </a>
@@ -341,7 +344,7 @@ export default function Home() {
                     {exp.skills.length > 0 && (
                       <div className="flex flex-wrap gap-2">
                         {exp.skills.map((skill) => (
-                          <span key={skill} className="bg-purple-500/30 text-purple-200 px-3 py-2 rounded-md text-sm border border-purple-500/50 hover:border-purple-400 transition-colors">
+                          <span key={skill} className="bg-slate-900/80 text-slate-300 px-3 py-2 rounded-md text-sm border border-purple-700/60 hover:border-purple-600 transition-colors shadow-sm shadow-purple-900/30">
                             {skill}
                           </span>
                         ))}
@@ -358,7 +361,7 @@ export default function Home() {
       {/* Projects Section */}
       <section id="projects" className="py-20 px-4 sm:px-6 lg:px-8 bg-slate-950">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold text-white mb-12 text-center">Featured Projects</h2>
+          <h2 className="text-4xl font-bold text-white mb-12 text-center">My Projects</h2>
           <div className="grid md:grid-cols-2 gap-6">
             {projects.map((project, idx) => (
               <div key={idx} className="bg-slate-800/50 border border-slate-700 rounded-lg p-6 hover:border-purple-500/50 transition-all hover:shadow-lg hover:shadow-purple-500/10">

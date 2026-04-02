@@ -214,11 +214,11 @@ html {
 
 /* Selection color */
 ::selection {
-  background-color: rgb(168, 85, 247);
-  color: white;
+  background-color: rgb(30, 30, 30);
+  color: rgb(200, 200, 200);
 }
 
 ::-moz-selection {
-  background-color: rgb(168, 85, 247);
-  color: white;
+  background-color: rgb(30, 30, 30);
+  color: rgb(200, 200, 200);
 }

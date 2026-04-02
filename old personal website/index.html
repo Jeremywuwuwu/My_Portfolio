@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Welcome to my journey</title>
+
+  <style>
+    /* Base + shared section styling */
+    body { margin: 0; }
+    .section { font-family: 'Arial', sans-serif; margin-left: 20px; scroll-margin-top: 70px;}
+    h2 { color: purple; font-size: 2em; margin-bottom: 20px; }
+    h3 {color: rgb(76, 32, 7); font-size: 1.25em; margin-bottom: 20px;}
+    .about-container { text-align: left; padding: 20px; margin-left: 0; }
+    .about-container h3 { margin-bottom: 0; }
+    .travelling-container { text-align: left; padding: 20px; box-sizing: border-box; }
+    .personal-info h3 { color: rgb(76, 32, 7); font-size: 1.45em; }
+    #about .subtitle { color: rgb(76, 32, 7); }
+
+/* ==== About section styling ==== */
+.about-hero {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 24px;
+  align-items: center;
+}
+
+.about-text { display: block; }
+.about-image { justify-self: end; }
+
+.name-title {
+  margin: 0 0 8px 0;
+  font-size: 2em;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #333;
+}
+
+.aka {
+  font-weight: normal;
+  color: #666;
+}
+
+.edu-group {
+  margin: 10px 0 14px 0;
+}
+
+.credential-line strong {
+  font-weight: 700;
+}
+
+.credential-line span {
+  font-weight: 400;
+  color: #333;
+}
+
+/* Center "About Me" title even with image */
+.about-text h2 {
+  text-align: center;
+  width: 100%;
+  font-size: 2.2em;
+  font-weight: 700;
+  margin-bottom: 25px;
+  grid-column: 1 / -1; /* spans entire grid width */
+  justify-self: center; /* keeps it visually centered */
+}
+
+/* Make your name stand out more */
+.name-title {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 2.4em;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 5px;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.aka {
+  font-weight: 400;
+  font-size: 0.9em;
+  color: #000; /* black instead of grey */
+}
+
+/* Refined styling for your university/degree lines */
+.edu-line {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 1.15em;
+  color: #333;
+  background: linear-gradient(to right, rgba(72,40,175,0.05), transparent);
+  padding: 4px 8px;
+  border-left: 4px solid rgba(202, 138, 78, 0.6);
+  margin: 6px 0;
+  border-radius: 4px;
+}
+
+/* Tighten spacing between tech skills and interests */
+.credential-line {
+  margin-bottom: 0;
+}
+
+/* Keep responsive grid behavior */
+@media (max-width: 720px) {
+  .about-text h2 { text-align: left; } /* avoids awkward centering on mobile */
+}
+
+/* Responsive: stack on smaller screens */
+@media (max-width: 720px) {
+  .about-hero {
+    grid-template-columns: 1fr;
+  }
+  .about-image {
+    justify-self: start;
+  }
+}
+
+    /* Layout helpers */
+    .location-container { display: flex; align-items: center; margin-bottom: 15px; }
+    .location-text { flex: 1; margin-right: 20px; }
+    img { max-width: 100%; height: auto; }
+    .location-container .arizona-image { margin-right: 20px; }
+    .floattext { float: left; margin-top: 20px; }
+    .floatimage { float: right; margin-right: 20px; margin-top: 35px; }
+
+    /* Responsive iframe helper (for Google Slides / PPT embeds) */
+    .responsive-embed { position: relative; padding-top: 56.25%; /* 16:9 */ }
+    .responsive-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Welcome to my Personal Website</h1>
+  </header>
+
+  <!-- Reordered NAV: About, Experience, Identity, Analytical Projects, NBA, Travelling, Articles & Blogs, Contact -->
+  <nav>
+    <ul>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#experience-identity">Experience &amp; Identity</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#nba">NBA</a></li>
+      <li><a href="#passion-for-travelling">Travelling</a></li>
+      <li><a href="#blogs">Articles & Blogs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- About -->
+<section id="about" class="section">
+  <div class="about-container about-hero">
+    <div class="about-text">
+      <h2>About Me</h2>
+
+<div class="about-side">
+  <img src="headshot1.jpg" width="250" height="350" alt="Headshot of Hsin Min Wu (Jeremy)" />
+  <div class="linkedin-link">
+    <a href="https://www.linkedin.com/in/jeremywuwuwu/" target="_blank">My LinkedIn</a>
+  </div>
+</div>
+
+<div class="personal-info">
+  <h3 class="name-title">Hsin Min Wu <span class="aka">(Jeremy)</span></h3>
+
+
+        <!-- Education / Degrees -->
+        <div class="edu-group">
+          <p class="edu-line"><strong>Northeastern University</strong> — Masters in Analytics</p>
+          <p class="edu-line"><strong>University of Washington Seattle</strong> — Undergraduate</p>
+        </div>
+
+      <!-- Certificate -->
+      <p class="subtitle credential-line certificate-title">
+      <strong>Google Data Analytics Specialization Professional Certificate</strong>
+      </p>
+
+        <!-- Technical Skills -->
+        <p class="credential-line">
+          <strong>Technical Skills:</strong>
+          Meta Ads, R Programming, Structured Query Language (SQL), Tableau
+        </p>
+        <p class="credential-line">
+          <strong>Software & Tools:</strong>
+          Canva, Github, Google Analytics, Microsoft Office Suite, Monday CRM, Shopify, Slack, Wordpress
+        </p>
+        <p class="credential-line">
+          <strong>Languages:</strong>
+          English & Mandarin Chinese (Native), Cantonese (Fluent)
+        </p>        
+      </div>
+  </div>
+</section>
+</body>
+</html>
+
+
+<section id="experience-identity" class="section">
+  <div class="about-container">
+    <h2>Experience &amp; Identity</h2>
+
+    <div class="experience-text collapsed">
+      <p>
+        My passion for data analytics first took shape through my lifelong interest in basketball and the NBA. I became fascinated by how data collection and analysis can transform a team’s performance: from optimizing player rotations to shaping game plans and redefining old school drawn up plays. I personally experienced the evolution of NBA, from an earlier era where teams focused on assembling "as many all-star players as possible” to a more data-driven approach that emphasizes on building balanced rosters with effective role players supporting a team’s core. The growing influence of analytics has transformed how teams make strategic and in-game decisions, revealing that success in a 5v5 sport now depends less on individual stardom and more on optimizing team dynamics through data-informed insights. Every number tells a story, and in today’s era of technology and AI, those insights can be the difference between winning and losing a championship. In addition to my enthusiasm for sports analytics, my professional background in digital marketing has deepened my understanding on how impactful data can be. By analyzing KPIs & building dashboards, I’ve experienced how data-driven insights can optimally guide decision-making to produce measurable outcomes. This combination of interests ultimately inspired me to pursue a career in analytics, and I will be demonstrating some of my projects here on my personal website.
+      </p>
+
+      <p class="extra">
+        I am currently based in Seattle, Washington, completing my master’s degree in Analytics at Northeastern University. Having spent four years as an undergraduate at the University of Washington previously, I’ve developed a deep connection to the city and its culture. Seattle’s unique balance of innovation, natural beauty, and an active lifestyle perfectly reflects my own interests; whether it’s weightlifting, martial arts training, running/hiking, I also enjoy basketball and volleyball, though I’ve had to take a break from them due to past injuries. Beyond sports, I love reading, traveling, and listening to music that helps me decompress. As someone who enjoys being outdoors, I love Seattle’s scenic landscapes, working culture, and its beautiful mountain trails. I hope to continue building my career here in Washington after completing my master's degree, but I also remain open to any opportunities across the U.S. that will allow me to travel and build onto my understanding of this nation’s diverse cultures.
+      </p>
+
+      <p class="extra">
+        I was born and raised in Hong Kong for ten years under the British government system, where I got my first exposure to Western culture and its international perspectives. When I was 11 years old, I returned to Taiwan with my family and completed my secondary education at a European international school under the International Baccalaureate program. These experiences have shaped my global outlook and adaptability, allowing me to connect with people from diverse backgrounds both personally and professionally.
+      </p>
+    </div>
+
+    <button id="readMoreBtn">Read More...</button>
+  </div>
+</section>
+
+  
+  
+  <!-- NEW: Analytical Projects (between Identity and NBA) -->
+  <section id="projects" class="section">
+    <div class="about-container">
+      <h2>Personal Analytical Projects</h2>
+      <h3>My Dashboards & Case Studies - A curated selection of my personal analytical projects</h3>
+      <p>Project 1: Health Tracker Activity Analysis (BigQuery + Tableau)</p>
+      <div class="responsive-embed">
+        <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vRBOi2PO0rpIStaJaDyzigqS7b80CBszofhHiJu5YnRRULMSyHixpSH2ArMovc3cbJCjCTCPul1DMi2/pubembed?start=true&loop=false&delayms=60000" 
+        allowfullscreen
+        sandbox="allow-scripts allow-same-origin"
+        tabindex="-1"
+        loading="lazy"
+      ></iframe>
+
+      <!-- Optional: embed a highlight deck or dashboard (my best dashboard work!)-->
+      <!--
+      <div class="responsive-embed" style="margin-top:16px;">
+        <iframe src="YOUR_EMBED_URL_HERE" allowfullscreen></iframe>
+      </div>
+      -->
+
+    </div>
+  </section>
+
+  <!-- NBA -->
+  <section id="nba" class="section">
+    <div class="about-container">
+      <h2>National Basketball Association</h2>
+      <h3>Coming soon...</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Travelling -->
+  <section id="passion-for-travelling" class="section travel-section">
+    <div class="about-container travel-hero">
+      <h2>My Passion for Travelling</h2>
+      <h4>Exploring the world and experiencing different cultures has been a source of joy and motivation in my life. Travelling has enriched my understanding of cultural values and taught me how to see the same idea through different perspectives. This part of my journal captures the moments that keep my curiosity lit, and the lessons/joy that comes with it.</h4>        
+    </div>
+  
+   <!-- ASIA -->
+<div class="continent-block" id="asia">
+  <h3 class="continent-title">Asia</h3>
+
+  <!-- First row: 2 photos -->
+  <div class="travel-grid two">
+    <figure class="travel-card tilt-right">
+      <img src="101.JPEG" alt="Taiwan" loading="lazy" />
+      <figcaption>
+        <span class="place">Taipei, Taiwan</span>
+        <span class="note">Taipei 101, my beautiful home</span>
+      </figcaption>
+    </figure>
+
+    <figure class="travel-card tilt-left">
+      <img src="aboutme.JPG" alt="thailand" loading="lazy" />
+      <figcaption>
+        <span class="place">Phuket, Thailand</span>
+        <span class="note">A lot of fresh coconuts devoured here</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <!-- Second row: 3 photos (your original 3) -->
+  <div class="travel-grid three">
+    <figure class="travel-card tilt-left">
+      <img src="hk.JPEG" alt="HK" loading="lazy" />
+      <figcaption>
+        <span class="place">Hong Kong</span>
+        <span class="note">My childhood</span>
+      </figcaption>
+    </figure>
+
+    <figure class="travel-card">
+      <img src="japan.JPEG" alt="tokyo" loading="lazy" />
+      <figcaption>
+        <span class="place">Tokyo, Japan</span>
+        <span class="note">Vibrant downtown Ginza</span>
+      </figcaption>
+    </figure>
+
+    <figure class="travel-card tilt-right">
+      <img src="Jeju.JPG" alt="Jeju cliffs and ocean" loading="lazy" />
+      <figcaption>
+        <span class="place">Jeju, South Korea</span>
+        <span class="note">Golden skies and swaying palm trees</span>
+      </figcaption>
+    </figure>
+  </div>
+</div>
+  
+    <!-- EUROPE -->
+    <div class="continent-block" id="europe">
+      <h3 class="continent-title">Europe</h3>
+      <div class="travel-grid">
+        <figure class="travel-card tilt-left">
+          <img src="Netherlands.JPG" alt="Amsterdam canals" loading="lazy" />
+          <figcaption>
+            <span class="place">Amsterdam, Netherlands</span>
+            <span class="note">Amsterdam's canal during the sunset</span>
+          </figcaption>
+        </figure>
+  
+        <figure class="travel-card tilt-right">
+          <img src="Belgium.JPG" alt="Brussels canal with boats" loading="lazy" />
+          <figcaption>
+            <span class="place">Brussels, Belgium</span>
+            <span class="note">Waffles & Belgium Chocolate</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  
+   <!-- NORTH AMERICA -->
+<div class="continent-block" id="north-america">
+  <h3 class="continent-title">North America</h3>
+  <div class="travel-grid three">
+    <figure class="travel-card tilt-right">
+      <img  src="bay.JPEG" alt="sf" loading="lazy" />
+      <figcaption>
+        <span class="place">California, USA</span>
+        <span class="note">The Bay</span>
+      </figcaption>
+    </figure>
+
+    <figure class="travel-card">
+      <img src="Hawaii.JPG" alt="Hawaii beach and palm trees" loading="lazy" />
+      <figcaption>
+        <span class="place">Hawaii, USA</span>
+        <span class="note">My favourite place on earth</span>
+      </figcaption>
+    </figure>
+
+    <figure class="travel-card">
+      <img src="couv.JPEG" alt="Couv" loading="lazy" />
+      <figcaption>
+        <span class="place">Vancouver, CA</span>
+        <span class="note">Bored of Seattle food? No problem</span>
+      </figcaption>
+    </figure>
+
+    <figure class="travel-card tilt-left">
+      <img src="seattle.JPEG" alt="Washington" loading="lazy" />
+      <figcaption>
+        <span class="place">Washington, USA</span>
+        <span class="note">Pacific Northwest</span>
+      </figcaption>
+    </figure>
+
+    <figure class="travel-card">
+      <img src="Toronto.jpg" alt="Toronto skyline at dusk" loading="lazy" />
+      <figcaption>
+        <span class="place">Toronto, CA</span>
+        <span class="note">What color is the CN Tower</span>
+      </figcaption>
+    </figure>
+
+    <figure class="travel-card tilt-right">
+      <img class="arizona-image" src="Arizona.JPG" alt="Arizona desert landscape" loading="lazy" />
+      <figcaption>
+        <span class="place">Arizona, USA</span>
+        <span class="note">Red rocks, big skies, and super dry</span>
+      </figcaption>
+    </figure>
+  </div>
+</div>
+  </section>  
+
+ <!-- Blogs -->
+<section id="blogs" class="section">
+  <div class="about-container">
+    <h2>Articles & Blogs</h2>
+
+    <!-- Section 1: AI-Focused Articles -->
+    <h3>Foundation & Evolution of AI</h3>
+    <div class="article-list">
+      <article>
+        <h4><a href="https://dl.acm.org/doi/10.1145/3442188.3445922" target="_blank">Can Language Models Be Too Large?</a></h4>
+        <p class="description">An academic perspective on the scalability of LLMs and the trade-offs in performance and ethics</p>
+      </article>
+
+      <article>
+        <h4><a href="https://www.technologyreview.com/2020/02/17/844721/ai-openai-moonshot-elon-musk-sam-altman-greg-brockman-messy-secretive-reality/" target="_blank">OpenAI's Potential</a></h4>
+        <p class="description">A look inside OpenAI’s ambitions and the challenges they face</p>
+      </article>
+
+      <article>
+        <h4><a href="https://www.nytimes.com/2023/02/16/technology/bing-chatbot-transcript.html?unlocked_article_code=1.Bk0.q2R0.s_2n5eYCcveY&smid=url-share" target="_blank">Is AI Evil?</a></h4>
+        <p class="description">A raise to awareness on AI’s moral and ethical boundaries</p>
+      </article>
+    </div>
+
+    <!-- Section 2: Engineering & Human Factors -->
+    <h3>Application of Machines & Human Engineering in the Real World</h3>
+    <div class="article-list">
+      <article>
+        <h4><a href="https://www.theverge.com/2019/5/2/18518176/boeing-737-max-crash-problems-human-error-mcas-faa" target="_blank">The Catastrophe of the Boeing 737MAX</a></h4>
+        <p class="description">Deep dive into how design flaws and human factors contributed to aviation’s biggest crisis in recent history</p>
+      </article>
+
+      <article>
+        <h4><a href="https://www.forbes.com/councils/forbesbusinesscouncil/2021/10/06/how-to-identify-ai-opportunities/" target="_blank">How to Leverage AI</a></h4>
+        <p class="description">Identifying business-shifting AI use-cases</p>
+      </article>
+
+      <article>
+        <h4><a href="https://news.mit.edu/2023/ai-accelerates-problem-solving-complex-scenarios-1205" target="_blank">Accelerating Problem-Solving Skills in Complex Scenarios</a></h4>
+        <p class="description">Finding the best solutions with Machine Learning</p>
+      </article>
+
+      <article>
+        <h4><a href="https://hbr.org/2024/02/find-the-ai-approach-that-fits-the-problem-youre-trying-to-solve" target="_blank">Finding the Right Approach with AI</a></h4>
+        <p class="description">Right tool, right task: why picking the correct AI approach matters more than chasing the latest hype</p>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="about-container">
+      <h2>Contact Me</h2>
+      <strong>Email: <a href="mailto:jeremywuwuwu@gmail.com">jeremywuwuwu@gmail.com</a></strong>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Jeremy Wu. All rights reserved.</p>
+    <p class="site-note">This personal web application is developed through Figma Wire Framing, HTML5 & CSS. Currently not supported for mobile view.</p>
+  </footer>  
+</body>
+</html>
+
+<!--Jaca Script for the Read More button in my Experience & Identity Section-->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const readMoreBtn = document.getElementById("readMoreBtn");
+  const experienceText = document.querySelector(".experience-text");
+
+  readMoreBtn.addEventListener("click", () => {
+    experienceText.classList.toggle("expanded");
+
+    if (experienceText.classList.contains("expanded")) {
+      readMoreBtn.textContent = "Read Less...";
+    } else {
+      readMoreBtn.textContent = "Read More...";
+    }
+  });
+});
+</script>
