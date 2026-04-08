@@ -13,7 +13,11 @@ export default function Home() {
       school: "Northeastern University",
       location: "Seattle, WA",
       degree: "Master of Professional Studies - Analytics | Applied Machine Intelligence",
-      period: "Jan 2026 - Present"
+      period: "Jan 2026 - Present",
+      coursework: {
+        "Data Analysis": ["Descriptive Statistics (Data Visualization)", "Inferential Statistics (Hypothesis testing, Confidence Intervals, Regression)", "Probability Theory", "Data Warehouse & Data Queries", "Business/Enterprise Analytics"],
+        "Machine Learning & AI": ["Supervised Learning (Regression, Classification)", "Unsupervised Learning", "Deep Learning (Gen AI, Neural Networks, Transformers)", "Natural Language Processing", "Cloud Computing", "Computer Vision"]
+      }
     },
     {
       school: "University of Washington",
@@ -32,9 +36,9 @@ export default function Home() {
       period: "Mar 2025 - Aug 2025",
       description: "",
       details: [
-        "Directed e-commerce operations across multiple platforms, managing paid ads, email campaigns, and Instagram marketing with Meta ads and influencer collaborations, driving an 8% increase in overall sales and brand engagement",
-        "Designed and launched a retailer website via Shopify CSS and refined inventory databases and order logs in Excel, converting unstructured data into clean structured systems that improved long-term operational efficiency",
-        "First point of contact for customers while overseeing order fulfillment, inventory tracking, warehouse management, and FedEx shipping procedures"
+        "Directed e-commerce operations and managed paid ads and email campaigns, driving a 10% increase in online sales and 16% increase in pageviews after launching our new Shopify retailer website",
+        "Led Instagram marketing with Meta ads and influencer collaborations, securing a 7% monthly increase in social media engagement",
+        "Built and organized an operational database infrastructure in Excel — integrating inventory tracking, order management, and fulfillment workflows into a unified spreadsheet system that automated data workflow across teams"
       ],
       skills: ["Database Organization", "Metric Analysis", "Operations Management", "Digital Marketing", "Social Media Marketing"],
       logo: "https://d2xsxph8kpxj0f.cloudfront.net/310519663496153499/JkYwqsdgFrJuKUAT27FxvG/Dantelle_D_Logo_White_e6371482-03a5-4911-ad4a-74bd4685ec82_2288491b.webp"
@@ -49,9 +53,9 @@ export default function Home() {
       location: "Redmond, Washington",
       description: "",
       details: [
-        "Analyzed KPIs across all channels with Google Analytics, producing data-driven reports that revised marketing strategies and achieved an average of 13.5% increase in all sales",
-        "Optimized campaign bids, implemented promotions, and pinpointed keywords using Jungle Scout and Google Trends to drive click rates",
-        "Streamlined order processing and expanded product lines across Amazon, Shopify, and Home Depot Vendor Central, scaling operations across automotive, kitchenware, and furniture industries"
+        "Presented weekly KPI reports across all marketing channels using Google Analytics, highlighting patterns and opportunities that drove marketing strategy revisions",
+        "Optimized campaign bids and targeted promotions resulting in a 20% increase in click rate, leveraging Google Trends for keyword research to achieve an overall of 13.5% increase in total sales",
+        "Streamlined order processing and expanded market presence by scaling our automotive, kitchenware, and furniture product lines across Amazon, Shopify, and Home Depot Vendor Central"
       ],
       skills: ["Marketing Analysis", "Digital Marketing", "Order Processing", "Vendor Management"],
       logo: "https://d2xsxph8kpxj0f.cloudfront.net/310519663496153499/JkYwqsdgFrJuKUAT27FxvG/SFA-removebg-preview_a968afcb.png"
@@ -64,9 +68,9 @@ export default function Home() {
       period: "Feb 2024 - June 2024",
       description: "",
       details: [
-        "Managed projects by reviewing quarterly marketing plans, allocating tasks across our departments, and conducting SEO audits that delivered an average 8% increase in organic traffic and secured multiple top 5 organic rankings for clients",
-        "Drove client retention through weekly meetings to address requests and expanded market presence by developing blogs and newsletter campaigns via WordPress and Mailchimp",
-        "Strengthened the firm's team by leading candidate interviews and screenings for our SEO, Web Design, and Video Graphic departments"
+        "Led project management and weekly client meetings for marketing revisions, achieving 100% monthly client retention",
+        "Conducted SEO audits and refined blog and newsletter campaigns, delivering an 18% increase in organic traffic across client websites and securing multiple top 5 organic rankings",
+        "Recruited and screened top talent for our SEO, Web Design, and Video Graphics departments, strengthening the firm's internal teams"
       ],
       skills: ["Customer Relationship Management", "Digital Marketing", "Project Management", "Recruiting"],
       logo: "https://d2xsxph8kpxj0f.cloudfront.net/310519663496153499/JkYwqsdgFrJuKUAT27FxvG/mp_720eb2e7.webp"
@@ -88,11 +92,11 @@ export default function Home() {
   ];
 
   const skills = {
-    "Programming Languages": ["Python", "R", "SQL"],
-    "Technologies & Frameworks": ["Tableau", "Microsoft Office Suite", "PrusaSlicer"],
-    "Applications & Tools": ["Meta Ads", "Monday CRM", "Shopify", "Slack", "Google Analytics", "Jungle Scout", "WordPress", "Mailchimp"],
-    "AI & LLMs": ["Claude", "Notion", "Manus AI", "OpenAI"],
-    "Machine Learning": ["PyTorch", "TensorFlow"]
+    "Programming Languages": ["Python", "R", "SQL"].sort(),
+    "Technologies & Frameworks": ["Microsoft Office 365", "PrusaSlicer", "Tableau"].sort(),
+    "Machine Learning": ["PyTorch", "Scikit-learn", "TensorFlow"].sort(),
+    "Applications & Tools": ["Google Analytics", "Jungle Scout", "Mailchimp", "Meta Ads", "Monday CRM", "Shopify", "Slack", "WordPress"].sort(),
+    "AI & LLMs": ["Anthropic", "Manus AI", "NotebookLM", "Notion", "OpenAI"].sort()
   };
 
   const certifications = [
@@ -127,9 +131,9 @@ export default function Home() {
       <nav className="fixed top-0 left-0 right-0 z-50 bg-slate-950/95 backdrop-blur-sm border-b border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
-            <div className="text-2xl font-bold bg-gradient-to-r from-purple-400 to-fuchsia-500 bg-clip-text text-transparent">
+            <a href="#" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }} className="text-2xl font-bold bg-gradient-to-r from-purple-400 to-fuchsia-500 bg-clip-text text-transparent hover:opacity-60 hover:scale-110 transition-all duration-200 cursor-pointer">
               Wu
-            </div>
+            </a>
             <div className="hidden md:flex items-center gap-8">
               <a href="#about" className="text-slate-300 hover:text-white transition-colors text-sm font-medium">ABOUT</a>
               <a href="#education" className="text-slate-300 hover:text-white transition-colors text-sm font-medium">EDUCATION</a>
@@ -225,7 +229,7 @@ export default function Home() {
           <div className="space-y-6">
             {education.map((edu, idx) => (
               <div key={idx} className="bg-slate-800/50 border border-slate-700 rounded-lg p-6 hover:border-slate-600 transition-colors">
-                <div className="flex items-start justify-between">
+                <div className="flex items-start justify-between mb-4">
                   <div className="flex-1">
                     <h3 className="text-xl font-bold text-white mb-2">{edu.school}</h3>
                     <p className="text-purple-400 font-semibold mb-1">{edu.degree}</p>
@@ -237,6 +241,25 @@ export default function Home() {
                     className="w-16 h-16 object-contain ml-4"
                   />
                 </div>
+                {edu.coursework && (
+                  <div className="mt-4 pt-4 border-t border-slate-700">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                      {Object.entries(edu.coursework).map(([category, courses]) => (
+                        <div key={category} className="bg-slate-900/40 border border-slate-700/60 rounded-lg p-3 hover:border-purple-500/40 transition-colors">
+                          <p className="text-xs font-semibold text-purple-300 mb-2 uppercase tracking-wider">{category}</p>
+                          <ul className="space-y-1">
+                            {courses.map((course, cidx) => (
+                              <li key={cidx} className="text-xs text-slate-300 flex items-start">
+                                <span className="text-purple-400/60 mr-2">▸</span>
+                                <span>{course}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
               </div>
             ))}
           </div>
