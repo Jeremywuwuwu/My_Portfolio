@@ -29,6 +29,23 @@ export default function Home() {
 
   const experiences = [
     {
+      id: "neu",
+      titles: [
+        { title: "Front Desk Assistant", period: "April 2026 - Present" },
+        { title: "Proctor Assistant", period: "April 2026 - Present" }
+      ],
+      company: "Northeastern University",
+      location: "Seattle, Washington",
+      description: "",
+      details: [
+        "Coordinated 20+ campus events while administering data entry, operational records, and other database logs with 1000+ records",
+        "Directed students, visitors, and faculty inquiries with campus resources to ensure a smooth and safe environment",
+        "Assisted in analytics & project management graduate-level courses while providing IT/AV technical support"
+      ],
+      skills: ["Event Coordination", "Data Entry", "Customer Service", "IT Support"],
+      logo: "https://d2xsxph8kpxj0f.cloudfront.net/310519663496153499/JkYwqsdgFrJuKUAT27FxvG/NEUlogo_a02ad9a9.png"
+    },
+    {
       id: "jdstellar",
       title: "E-Commerce & Operations Coordinator",
       company: "JD Stellar LLC",
@@ -441,8 +458,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="bg-slate-900 border-t border-slate-800 py-12 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto text-center text-slate-400">
-          <p className="mb-2">© 2026 Jeremy Wu. All rights reserved.</p>
-          <p>Website built with HTML & CSS.</p>
+          <p>© 2026 Jeremy Wu. All rights reserved.</p>
         </div>
       </footer>
     </div>
